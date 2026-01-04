@@ -1,0 +1,10 @@
+# Requirements to load langraph and related libraries
+langgraph==1.0.5
+langchain==1.2.0
+langchain-community==0.4.1
+langchainhub==0.1.21
+langchain-core==1.2.5
+langchain-ollama
+wikipedia
+langchainhub
+# Install with: pip install -r requirements.txt
